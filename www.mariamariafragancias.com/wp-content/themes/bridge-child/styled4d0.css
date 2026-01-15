@@ -1,0 +1,27 @@
+/*
+Theme Name:   bridge child theme
+Description:  Write here a brief description about your child-theme
+Author:       Write here the author's name
+Author URL:   Write here the author's blog or website url
+Template:     bridge
+Version:      1.0
+Text Domain:  bridge-child
+*/
+
+/* Write here your own personal stylesheet */
+
+
+.woocommerce table.cart div.coupon .input-text, .woocommerce-page table.cart div.coupon .input-text {
+    border: #e0dede 1px solid!important;
+}
+
+.swnza_banner {
+	z-index:1000!important;
+	min-height: 43px!important;
+}
+
+.swnza_banner p {
+	font-size:14px!important;
+	font-weight: 600;
+	line-height:17px!important;
+}
